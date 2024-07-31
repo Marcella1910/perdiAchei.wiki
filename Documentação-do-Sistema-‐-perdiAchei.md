@@ -49,3 +49,7 @@ Protótipo web (link do projeto): [https://app.quant-ux.com/#/apps/662b90eec3924
 
 Link do colab:[https://colab.research.google.com/drive/1KHpc0iQM1-K9PAf4rjuDYvQn-QVs9bH0?usp=sharing]( https://colab.research.google.com/drive/1KHpc0iQM1-K9PAf4rjuDYvQn-QVs9bH0?usp=sharing)
 
+
+### Feito por: 
+Gabriele Modesto, Verônica Gonçalves e Marcella Oliveira.
+Info 5
