@@ -23,7 +23,9 @@ Uma **Pessoa** usuária poderá, além de cadastrar Postagens, pesquisar itens a
 
 
 # Modelo de Dados
+
 ## Modelo Conceitual
+![image](https://github.com/Marcella1910/perdiAchei/assets/101737211/f9b30dd2-9e73-49bf-9b11-0eb7b1cda055)![](![image](https://github.com/Marcella1910/perdiAchei/assets/101737211/f9b30dd2-9e73-49bf-9b11-0eb7b1cda055))
 
 
 ## Modelo Lógico
