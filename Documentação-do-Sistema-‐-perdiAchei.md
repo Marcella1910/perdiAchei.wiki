@@ -1,3 +1,5 @@
+
+
 # Minimundo
 
 O sistema de Achados e Perdidos do IFES Campus Serra conterá as informações aqui detalhadas. O sistema trabalhará com os dados das Pessoas usuárias e das Postagens. 
@@ -17,10 +19,11 @@ Uma **Pessoa** usuária poderá, além de cadastrar Postagens, pesquisar itens a
 * Como administrador, eu quero criar relatórios.
 
 # Casos de Uso
-
+![diagrama perdiachei](https://github.com/user-attachments/assets/2aecabf4-88fa-4cba-89ac-ff34ec4c259e)
 
 
 # Diagramas de Atividades
+![DiagramaAtividades drawio](https://github.com/user-attachments/assets/14a0f41b-2a09-4720-9ee5-908308af62af)
 
 
 # Modelo de Dados
