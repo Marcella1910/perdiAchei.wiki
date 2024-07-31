@@ -19,6 +19,7 @@ Uma **Pessoa** usuária poderá, além de cadastrar Postagens, pesquisar itens a
 # Casos de Uso
 
 
+
 # Diagramas de Atividades
 
 
@@ -29,6 +30,8 @@ Uma **Pessoa** usuária poderá, além de cadastrar Postagens, pesquisar itens a
 
 
 ## Modelo Lógico
+![1722380970689](https://github.com/user-attachments/assets/804d5214-0810-40bc-b19e-a11a8bb8cceb)
+
 
 
 # Prototipação de Telas
